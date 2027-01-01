@@ -6,12 +6,11 @@ import { useState } from "react";
 function App(){
     const [showform,setshowform]=useState(false)
     
-
     return(<>
         <Navbar/>
         <div className="flex">
             <Sidebar openForm={()=>setshowform(!showform)}></Sidebar>
-            <ContentArea showform={showform} oncloseform={()=>setshowform(false)}/>
+            <ContentArea showform={showform} oncloseform={()=>setshowform(false)} handleEdit={setshowform}/>
         </div>
         </>
     )

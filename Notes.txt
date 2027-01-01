@@ -2,3 +2,5 @@ in tailwind css configv4 , configure the vite.config.js and then make a index.cs
 
 About Z index position Z index make sure that if two components have the overlapping on each other then who should be shown on the top of each other for that we use Z index and position property must be defined in order to use Z index
 
+Relative establishes a positioning reference for absolutely positioned descendants.
+Absolute positions an element relative to its nearest positioned ancestor (an ancestor with position: relative, absolute, fixed, or sticky). If no positioned ancestor exists, it is positioned relative to the initial containing block.
